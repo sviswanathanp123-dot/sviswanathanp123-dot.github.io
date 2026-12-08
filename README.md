@@ -1,4 +1,4 @@
-# 🌸 V. Swathilakshmi — AI/ML, Generative AI & Computer Vision Portfolio
+# 🦋 V. Swathilakshmi — AI/ML, Generative AI & Computer Vision Portfolio
 
 🔗 **Live Portfolio:** [https://github.io](https://github.io)
 
